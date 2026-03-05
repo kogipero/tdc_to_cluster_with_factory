@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_tdc_to_cluster_with_factory_plugin_FILE /home/onok/2026/2026-3/tdc_to_cluster_with_factory/build/tdc_to_cluster_with_factory.so)
+set(__QT_DEPLOY_TARGET_tdc_to_cluster_with_factory_plugin_TYPE SHARED_LIBRARY)
